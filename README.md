@@ -1,1 +1,2 @@
-# practica-git
+Nombre: Cris
+Carrera: Sistemas
